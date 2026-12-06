@@ -1,0 +1,5 @@
+{
+  "name": "Manim Studio",
+  "description": "Interactive web animation engine for explanatory math videos, ported from Manim Community Edition.",
+  "requestFramePermissions": []
+}
